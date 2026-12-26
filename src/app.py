@@ -17,7 +17,7 @@ from dashboard.data import load_all
 from dashboard.filters import Selection, apply_selection, full_selection, previous_period
 from recommendation import HybridRecommender
 
-st.set_page_config(page_title="EduPro | Learning Analytics", page_icon="🎓", layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="EduPro | Learning Analytics", page_icon="🎓", layout="wide", initial_sidebar_state="collapsed")
 ui.inject_css()
 
 

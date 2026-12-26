@@ -8,7 +8,17 @@ CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
-.block-container { padding-top: 1.6rem; padding-bottom: 3rem; max-width: 1550px; }
+.block-container { width: 100%; max-width: none; padding-left: 1.5rem; padding-right: 1.5rem; }
+[data-testid="stSidebar"] { min-width: 240px; }
+[data-testid="stSidebar"][aria-expanded="true"] { width: 240px; }
+[data-testid="stSidebar"][aria-expanded="true"] > div:first-child { width: 240px; }
+section[data-testid="stSidebar"] { width: 240px !important; min-width: 240px !important; }
+section[data-testid="stSidebar"] > div:first-child { width: 240px !important; }
+@media (max-width: 640px) {
+  section[data-testid="stSidebar"][aria-expanded="true"] { width: 240px !important; min-width: 240px !important; }
+  section[data-testid="stSidebar"][aria-expanded="true"] > div:first-child { width: 240px !important; }
+  .block-container { padding-left: 0.75rem; padding-right: 0.75rem; }
+}
 .main-title { font-size: 30px; font-weight: 800; letter-spacing: -1px; margin-bottom: 2px; }
 .subtitle { font-size: 14px; color: #737373; margin-bottom: 18px; }
 .section-title { font-size: 18px; font-weight: 700; margin: 16px 0 10px 0; }

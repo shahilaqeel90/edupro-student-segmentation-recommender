@@ -3,4 +3,4 @@ Number of Clusters,3.0
 Silhouette Score,0.5254943499090479
 Calinski-Harabasz Score,6447.967081674102
 Davies-Bouldin Score,0.6268872266256151
-PCA variance explained (2 components),0.9488508218416224
+PCA variance explained (2 components),0.948850821841623

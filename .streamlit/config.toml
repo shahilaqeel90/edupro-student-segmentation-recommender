@@ -4,6 +4,8 @@ primaryColor = "#0F766E"
 backgroundColor = "#F7F8FA"
 secondaryBackgroundColor = "#EEF0F3"
 textColor = "#171717"
+paddingTop = "1.2rem"
+paddingBottom = "2.5rem"
 
 [theme.sidebar]
 backgroundColor = "#171717"
