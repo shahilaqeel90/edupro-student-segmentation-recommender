@@ -1,0 +1,11 @@
+Table,Step,RowsBefore,RowsAfter
+Users,drop duplicate UserID,3000,3000
+Users,drop missing UserID,3000,3000
+Teachers,drop duplicate TeacherID,60,60
+Teachers,drop missing TeacherID,60,60
+Courses,drop duplicate CourseID,60,60
+Courses,drop missing CourseID,60,60
+Transactions,drop duplicate TransactionID,10000,10000
+Transactions,drop missing TransactionID,10000,10000
+Transactions,drop unparsable date/amount,10000,10000
+Transactions,drop broken references,10000,10000
